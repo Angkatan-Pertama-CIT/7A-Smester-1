@@ -21,3 +21,5 @@ git commit -m "pesan" simpan perubahan sebagai commit
 git push -u origin <nama branch> push branch baru ke github
 
 git pull origin main ambil perubahan terbaru dari main
+
+git fetch untuk mengambil seluruh list branch pada remote atau repository
