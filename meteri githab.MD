@@ -10,3 +10,4 @@ gitt add .: siapkan semua perubahan
 git commit -M "pesan": simpan perubahan sebagai commit 
 git push _U origin <nama branch>: push branch baru ke GitHub 
 git pull orgin main: ambil perubahan terbaru dari main 
+git fecth diperuntukan untuk menhambil list seluruh branch pada rimot atau repository
