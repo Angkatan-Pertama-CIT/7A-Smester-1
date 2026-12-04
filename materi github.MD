@@ -18,3 +18,5 @@ git commit -m "pesan":simpan perubahan sebagai commit
 git push -u origin <nama branch>:push baru ke github
 
 git pull origin main:ambil perubahaan terbaru dari main
+
+git fetch:diperuntukan untuk mengambil seluruh list branch pada repository atau remote
