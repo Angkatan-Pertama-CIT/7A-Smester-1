@@ -24,3 +24,4 @@ git pull origin main :       ambil perubahan terbaru dari main
 C:\Users\WIN10\Documents\fathan\materi github.MD
 
 git fetch origin: untuk mengambil seluruh branch yang ada pada repository
+salman keren
